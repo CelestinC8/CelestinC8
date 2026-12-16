@@ -28,12 +28,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/CelestinC8/your-gamedev-repo">Game Dev &amp; 3D Prototypes</a></h4>
-      <p>Combat mechanics, rigged character animations, and experimental card-game prototypes built for fun.</p>
-      <p><code>TypeScript</code> <code>3D</code> <code>Experiments</code></p>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h4><a href="https://github.com/CelestinC8/your-modding-repo">Modding &amp; Co-op Configs</a></h4>
       <p>Custom load orders, self-hosted Linux server setups, and co-op tweaks for turning single-player classics into multiplayer sandboxes.</p>
       <p><code>Linux</code> <code>Modding</code> <code>Tooling</code></p>
@@ -58,9 +53,23 @@
 
 ### Side Quests &amp; Hobbies
 
-```text
-> status --current
+<table>
+  <tr>
+    <td width="80%" valign="middle">
+<pre><code>&gt; status --current
   [building]   Custom scripts, quirky mini-games, and lightweight desktop tweaks
   [modding]    Co-op setups, custom skins, and self-hosted game servers
+  [hooping]    Basketball and hitting the court
   [collecting] Physical proxy decks and classic tabletop card games
-  [watching]   Action anime and retro 90s classics
+  [watching]   Action anime and retro 90s classics</code></pre>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <img src="./kobe.svg" width="110" alt="Mini Kobe #24 pointing in the air" />
+    </td>
+  </tr>
+</table>
+
+<!-- Footer Wave -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b26&height=90&section=footer" alt="Footer Wave" />
+</div>
