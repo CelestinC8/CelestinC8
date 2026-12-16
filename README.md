@@ -1,6 +1,10 @@
 <div align="center">
   <h1>Hey, I'm Celestin!</h1>
-  <p><strong>Builder of Weird Tools, Game Mods &amp; Enterprise Apps</strong></p>
+  <p>
+    <img src="./jordan1-left.svg?v=3" width="66" align="absmiddle" alt="Air Jordan 1 Lakers pixel art" />
+    &nbsp;<strong>Builder of Weird Tools, Game Mods &amp; Enterprise Apps</strong>&nbsp;
+    <img src="./jordan1-right.svg?v=3" width="66" align="absmiddle" alt="Air Jordan 1 Lakers pixel art" />
+  </p>
   <p>
     Enterprise data wrangling by day, playful tinkering by night.<br />
     I like bending games, browsers, and databases into doing things they probably weren't meant to do.
@@ -60,7 +64,7 @@
   [watching]   Action anime and retro 90s classics</code></pre>
     </td>
     <td width="28%" align="center" valign="middle">
-      <img src="./kobe.svg" width="145" alt="Kobe #8 pixel art dunk" />
+      <img src="./kobe.svg?v=2" width="145" alt="Kobe #8 pixel art dunk" />
     </td>
   </tr>
 </table>
