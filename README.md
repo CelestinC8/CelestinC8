@@ -51,7 +51,7 @@
 
 <table>
   <tr>
-    <td width="80%" valign="middle">
+    <td width="72%" valign="middle">
 <pre><code>&gt; status --current
   [building]   Custom scripts, quirky mini-games, and lightweight desktop tweaks
   [modding]    Co-op setups, custom skins, and self-hosted game servers
@@ -59,8 +59,8 @@
   [collecting] Physical proxy decks and classic tabletop card games
   [watching]   Action anime and retro 90s classics</code></pre>
     </td>
-    <td width="20%" align="center" valign="middle">
-      <img src="./kobe.svg" width="110" alt="Mini Kobe #24 pointing in the air" />
+    <td width="28%" align="center" valign="middle">
+      <img src="./kobe.svg" width="145" alt="Kobe #8 pixel art dunk" />
     </td>
   </tr>
 </table>
