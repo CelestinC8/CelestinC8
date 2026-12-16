@@ -31,8 +31,8 @@
   <tr>
     <td colspan="2" valign="top">
       <h4>Modding &amp; Co-op Configs</h4>
-      <p>Custom load orders, self-hosted Linux server setups, and co-op tweaks for turning single-player classics into multiplayer sandboxes.</p>
-      <p><code>Linux</code> <code>Modding</code> <code>Tooling</code></p>
+      <p>Custom load orders, co-op tweaks for turning single-player classics into multiplayer sandboxes.</p>
+      <p><code>Modding</code> <code>Tooling</code></p>
     </td>
   </tr>
 </table>
