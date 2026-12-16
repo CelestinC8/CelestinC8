@@ -67,5 +67,5 @@
 
 <!-- Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b26&height=90&section=footer" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1761,40:552583,75:d98732,100:fdb927&height=90&section=footer" alt="Footer Wave" />
 </div>
