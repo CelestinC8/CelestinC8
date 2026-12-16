@@ -42,8 +42,6 @@
 ### Tech Stack
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Database-SQL%20%2F%20PL%2FSQL-ff9e64?style=for-the-badge&labelColor=1a1b26" alt="SQL / PL-SQL" />
-  <img src="https://img.shields.io/badge/Platform-Oracle%20APEX-f7768e?style=for-the-badge&labelColor=1a1b26" alt="Oracle APEX" />
   <img src="https://img.shields.io/badge/Script-JavaScript-e0af68?style=for-the-badge&labelColor=1a1b26" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Markup-HTML5-ff9e64?style=for-the-badge&labelColor=1a1b26" alt="HTML5" />
   <img src="https://img.shields.io/badge/Style-CSS3-bb9af7?style=for-the-badge&labelColor=1a1b26" alt="CSS3" />
